@@ -1,0 +1,214 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+:root {
+    --laranja-claro: #ffffff;
+    --alto-contraste-fundo: #000000;
+    --alto-contraste-texto: #4c00ff;
+    --alto-contraste-link: #ff0000;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #0d0d0d;
+    /* Preto */
+    color: #ffffff;
+    /* Branco */
+    margin: 0;
+    padding: 0;
+}
+
+/* HEADER */
+header {
+    background-color: #e60012;
+    /* Vermelho */
+}
+
+.nav-img {
+    width: 150px;
+}
+
+.nav-link {
+    color: #ffffff;
+    font-weight: bold;
+    margin-left: 20px;
+    transition: color 0.3s;
+}
+
+.nav-link:hover {
+    color: #0033a0;
+    /* Azul */
+}
+
+/* Seção Início */
+.inicio-fundo {
+    background: url('img/spiderman-bg.jpg') no-repeat center center/cover;
+    height: 80vh;
+    border-radius: 20px;
+    padding: 40px;
+}
+
+.esquerda-conteudo h1 {
+    color: #ffffff;
+    text-shadow: 2px 2px #000;
+}
+
+.botao-inicio {
+    background-color: #e60012;
+    /* Vermelho */
+    border: none;
+    color: #ffffff;
+}
+
+.botao-inicio:hover {
+    background-color: #0033a0;
+    /* Azul */
+}
+
+/* Seção História */
+.secao-tropicalia h2 {
+    color: #e60012;
+    /* Vermelho */
+    margin-bottom: 20px;
+}
+
+.secao-tropicalia p {
+    font-size: 1.1rem;
+    color: #ffffff;
+}
+
+/* Galeria */
+.fundo-galeria {
+    background-color: #0033a0;
+    /* Azul */
+    border-radius: 20px;
+    padding: 20px;
+}
+
+.fundo-galeria img {
+    box-shadow: 0 0 10px rgba(230, 0, 18, 0.6);
+    /* Vermelho */
+    transition: transform 0.3s;
+}
+
+.fundo-galeria img:hover {
+    transform: scale(1.05);
+}
+
+/* Formulário */
+.formulario {
+    background-color: #1a1a1a;
+    /* Quase preto */
+    padding: 30px;
+    box-shadow: 0 0 20px rgba(0, 51, 160, 0.4);
+    /* Azul */
+}
+
+.formulario h2 {
+    color: #e60012;
+    /* Vermelho */
+}
+
+.form-control {
+    background-color: #0d0d0d;
+    border: 1px solid #444;
+    color: #ffffff;
+}
+
+.form-control:focus {
+    border-color: #0033a0;
+    /* Azul */
+    box-shadow: 0 0 5px rgba(0, 51, 160, 0.5);
+}
+
+.tamanho-botao {
+    background-color: #e60012;
+    /* Vermelho */
+    border: none;
+    color: #ffffff;
+}
+
+.tamanho-botao:hover {
+    background-color: #0033a0;
+    /* Azul */
+}
+
+/* Rodapé */
+footer {
+    background-color: #1a1a1a;
+    /* Quase preto */
+    color: #ffffff;
+    margin-top: 50px;
+}
+
+footer i {
+    font-size: 1.5rem;
+    color: #e60012;
+    margin: 0 10px;
+    transition: color 0.3s;
+}
+
+footer i:hover {
+    color: #0033a0;
+    /* Azul */
+}
+
+.menu-acessibilidade {
+    position: fixed;
+    top: 2rem;
+    right: 20px;
+    z-index: 1000;
+}
+
+.rotacao-botao {
+    transform: rotate(-90deg);
+    transform-origin: right center;
+}
+
+.opcoes-acessibilidade {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.opcoes-acessibilidade button {
+    margin-bottom: 5px;
+}
+
+.apresenta-lista {
+    display: none;
+}
+
+.alto-contraste {
+    background-color: var(--alto-contraste-fundo);
+    color: var(--alto-contraste-texto);
+}
+
+.alto-contraste header,
+.alto-contraste footer,
+.alto-contraste .formulario {
+    background-color: var(--alto-contraste-fundo);
+    color: var(--alto-contraste-texto);
+}
+
+.alto-contraste .nav-link {
+    color: var(--alto-contraste-link);
+}
+
+.alto-contraste .botao-inicio,
+.alto-contraste .formulario button,
+.alto-contraste .btn-primary {
+    background-color: var(--alto-contraste-link);
+    color: var(--alto-contraste-fundo)
+}
+
+.alto-contraste #tropicalia {
+    background: none;
+}
+
+.alto-contraste #galeria {
+    background-color: var(--alto-contraste-fundo);
+}
+
+.alto-contraste .fundo-galeria {
+    background: none;
+}
